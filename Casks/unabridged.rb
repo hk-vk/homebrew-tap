@@ -1,6 +1,6 @@
 cask "unabridged" do
-  version "0.3.4"
-  sha256 "ccee5c01c357dc9c79f3b8bd70eb754f4fc30a5421fb07cbba6ceecb3156c473"
+  version "0.3.5"
+  sha256 "9f4240214f900dd9569acc8e33ca675e822b5af0af7eab126246dfb52c04ee2d"
   auto_updates true
 
   url "https://github.com/hk-vk/unabridged/releases/download/v#{version}/Unabridged-#{version}.zip"
