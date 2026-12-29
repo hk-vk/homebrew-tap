@@ -1,6 +1,6 @@
 cask "badgebar" do
-  version "0.4.1"
-  sha256 "5b988fd57a2fa145978bf22adf054a97c1c7f571e8888d92e8e5c0013e497651"
+  version "0.4.2"
+  sha256 "8fe84e1b6e82e99477dca673603dbe84b18dc9f1bc6854bde4a443755da82d55"
   auto_updates true
 
   url "https://github.com/hk-vk/badgebar/releases/download/v#{version}/BadgeBar-#{version}.zip"
